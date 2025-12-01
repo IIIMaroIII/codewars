@@ -1,9 +1,9 @@
-package lt.esdc.training.charProblem;
+package lt.esdc.training.eightKyu;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 
-public class CharProblem {
+public class EightKyu {
     static void main(String[] args) {
         init();
     }
